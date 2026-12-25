@@ -5,10 +5,7 @@ provider "aws" {
 
 # Find the existing security group
 data "aws_security_group" "mysg" {
-  filter {
-    name   = "group-name"
-    values = ["mysg"]
-  }
+  id = "sg-07f67ded2f9a0c88f"
 }
 
 # Tomcat Server
