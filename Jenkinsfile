@@ -13,12 +13,12 @@ pipeline {
         SSH_PRIVATE_KEY_PATH = "~/.ssh/mujahed.pem"  // Path to your private key
     }
 
-    stages {
-        stage('Checkout Repository') {
-            steps {
-                git branch: 'master', url: 'https://github.com/patanfouziya/spring-petclinic.git'
-            }
-        }
+    stage('Checkout Repository') {
+    steps {
+        git branch: 'main',
+            url: 'https://github.com/Ymn-T2/spring-petclinic.git'
+    }
+} 
 
         stage('Setup Terraform') {
             steps {
