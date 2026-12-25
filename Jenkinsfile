@@ -3,9 +3,9 @@ pipeline {
     
     tools {
         // Define tools with the names you set in Global Tool Configuration
-        terraform 'terra'  // This uses the tool with the name 'terraform'
+        terraform 'terraform'  // This uses the tool with the name 'terraform'
         ansible 'ansible'      // This uses the tool with the name 'ansible'
-        maven 'maven'      // This uses the tool with the name 'maven'
+        maven 'Maven-3.8.7'      // This uses the tool with the name 'maven'
     }
     environment {
         AWS_ACCESS_KEY = credentials('AWS_KEY')
